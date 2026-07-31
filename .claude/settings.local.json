@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(findstr route:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
